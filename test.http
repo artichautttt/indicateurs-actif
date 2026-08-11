@@ -1,0 +1,33 @@
+POST http://localhost:8080/api/actifs
+Content-Type: application/json
+
+{
+  "nom": "Barrage de Sainte-Croix",
+  "type": "Barrage",
+  "statut": "En service"
+}
+
+
+###
+POST http://localhost:8080/api/indicateurs
+Content-Type: application/json
+
+{
+  "nom": "Niveau du réservoir",
+  "valeur": 75.5,
+  "unite": "%",
+  "dateMesure": "2026-08-11",
+  "actif": {
+    "id": 1
+  }
+}
+
+###
+PUT http://localhost:8080/api/actifs/1
+Content-Type: application/json
+
+{
+  "nom": "Barrage de Sainte-Croix (rénové)",
+  "type": "Barrage",
+  "statut": "En maintenance"
+}
